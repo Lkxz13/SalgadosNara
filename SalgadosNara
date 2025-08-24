@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salgados Nara</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fffaf0;
+      color: #333;
+    }
+
+    header {
+      background: #ff914d;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .item {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .item h3 {
+      margin: 10px 0 5px;
+    }
+
+    .preco {
+      font-weight: bold;
+      color: #ff6600;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background: #ff6600;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #ff4500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #ff914d;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🥟 Salgados Nara</header>
+
+  <section class="galeria">
+    <div class="item">
+      <img src="https://via.placeholder.com/250x150" alt="Salgado
+      de Presunto e Mussarela">
+      <h3>Salgado de Presunto e Mussarela</h3>
+      <p class="preco">R$ 8,00</p>
+      <button onclick="encomendar('Salgado de Presunto e Mussarela')">Encomendar</button>
+    </div>
+    <div class="item">
+      <img src="https://via.placeholder.com/250x150" alt="Salgado Mini Pizza">
+      <h3>Salgado Mini Pizza</h3>
+      <p class="preco">R$ 8,00</p>
+      <button onclick="encomendar('Salgado Mini Pizza')">Encomendar</button>
+    </div>
+    <div class="item">
+      <img src="https://via.placeholder.com/250x150" alt="xxxxxxx">
+      <h3>xxxxxxx</h3>
+      <p class="preco">R$ 0,00</p>
+      <button onclick="encomendar('xxxxxxx')">Encomendar</button>
+    </div>
+  </section>
+
+  <footer>
+      Contato: <a href="https://wa.me/67981026138" style="color:white; text-decoration: underline;">WhatsApp</a>  
+    <br> © 2025 Salgados Nara
+  </footer>
+
+  <script>
+    function encomendar(produto) {
+      let numero = "67981026138"; // coloque seu número de WhatsApp aqui
+      let mensagem = `Olá! Quero encomendar: ${produto}. Como funciona o pagamento?`;
+      let url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
